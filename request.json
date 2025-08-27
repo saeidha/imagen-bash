@@ -1,0 +1,12 @@
+{
+  "instances": [
+    {
+      "prompt": "a professional photo of a delicious, freshly baked croissant on a marble tabletop, next to a cup of coffee"
+    }
+  ],
+  "parameters": {
+    "sampleCount": 1,
+    "aspectRatio": "1:1",
+    "negativePrompt": "blurry, out of focus, cartoon"
+  }
+}
